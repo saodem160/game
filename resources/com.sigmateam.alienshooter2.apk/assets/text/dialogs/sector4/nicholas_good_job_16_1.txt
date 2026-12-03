@@ -1,0 +1,4 @@
+There is a mini-teleport inside Kate's 
+beacon I made. 
+It triggers automatically when the 
+owner is in danger.

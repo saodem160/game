@@ -1,0 +1,3 @@
+Enhanced modification the W10 VAMPIRE with additional
+fire damage. Enemies are set on fire and receive a lot
+of periodic damage.

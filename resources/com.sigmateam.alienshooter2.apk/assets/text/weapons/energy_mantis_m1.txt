@@ -1,0 +1,4 @@
+A heavy pulse gun prototype. 
+Magazine and destructive capacity
+are enhanced. Can be installed on
+a static mount.

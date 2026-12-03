@@ -1,0 +1,16 @@
+package com.unity3d.services.core.webview.bridge;
+
+/* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+/* JADX INFO: loaded from: classes4.dex */
+public enum WebViewBridgeError {
+    CLASS_NOT_FOUND,
+    CLASS_NOT_EXPOSED,
+    GETALLOWEDMETHODS_NOT_FOUND,
+    GETALLOWEDMETHODS_INVOCATION_FAILED,
+    METHOD_NOT_FOUND,
+    METHOD_UNALLOWED,
+    DATA_JSON_PARSE_FAILED,
+    DATA_GET_PARAMETER_VALUE_FAILED,
+    DATA_PARAMETER_NULL,
+    INVOCATION_FAILED
+}

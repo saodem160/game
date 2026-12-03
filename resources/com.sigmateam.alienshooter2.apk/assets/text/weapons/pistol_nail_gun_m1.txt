@@ -1,0 +1,3 @@
+Metal spikes instantly hit the target.
+The cost of the high fire rate is
+the low damage of this weapon.

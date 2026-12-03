@@ -1,0 +1,3 @@
+Enhanced modification the LIBERT SP700 with additional
+cryo-damage. The cryo effect is imposed on enemies,
+slows them down and deals periodic damage.

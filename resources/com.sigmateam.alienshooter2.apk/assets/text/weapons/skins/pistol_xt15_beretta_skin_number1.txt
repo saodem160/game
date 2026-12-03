@@ -1,0 +1,3 @@
+Enhanced modification the XT70 BERETTA with additional
+acid damage. Acid deals periodic damage. Enemies dying 
+in acid explode, causing additional area damage.

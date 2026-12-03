@@ -1,0 +1,2 @@
+Chance of throwing a special 
+grenade when reloading AR.

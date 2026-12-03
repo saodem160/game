@@ -1,0 +1,3 @@
+Enhanced modification the SGP70 NEXUS with additional
+cryo-damage. The cryo effect is imposed on enemies,
+slows them down and deals periodic damage.

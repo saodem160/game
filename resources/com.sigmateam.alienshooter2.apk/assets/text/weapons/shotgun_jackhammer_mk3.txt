@@ -1,0 +1,5 @@
+Shotgun with gas vent automatics.
+It uses special detachable drum 
+magazines, which provides good 
+fire rate and spread, but they greatly
+increase weapon's weight.

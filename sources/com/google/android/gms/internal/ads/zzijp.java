@@ -1,0 +1,41 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+/* JADX INFO: loaded from: classes2.dex */
+final class zzijp implements zzifs {
+    static final zzifs zza = new zzijp();
+
+    private zzijp() {
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzifs
+    public final boolean zza(int i) {
+        switch (i) {
+            case 0:
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+            case 8:
+            case 9:
+            case 10:
+            case 11:
+            case 12:
+            case 13:
+            case 15:
+            case 16:
+            case 18:
+            case 19:
+            case 20:
+            case 21:
+                return true;
+            case 14:
+            case 17:
+            default:
+                return false;
+        }
+    }
+}

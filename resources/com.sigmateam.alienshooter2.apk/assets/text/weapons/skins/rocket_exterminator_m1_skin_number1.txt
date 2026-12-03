@@ -1,0 +1,3 @@
+Enhanced modification the EXTERMINATOR M50.
+Acid deals periodic damage.Enemies dying in acid explode, 
+causing additional area damage.

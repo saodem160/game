@@ -1,0 +1,4 @@
+Enhanced modification the FT50 DESERT EAGLE 
+supplemented by underbarrel grenade launcher.
+Periodically shoots from a under-barrel grenade
+launcher, inflicting powerful area damage.

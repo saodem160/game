@@ -1,0 +1,3 @@
+Enhanced modification the SPLITTER AQ-420 with increased
+chance of ricochet. Projectiles get the chance to bounce
+into nearby enemies.

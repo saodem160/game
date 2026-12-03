@@ -1,0 +1,5 @@
+Multi-barreled missile launcher.
+Uses 73 mm fin-stabilized missiles
+with cumulative warhead.
+High rate of fire, but long reload time.
+

@@ -1,0 +1,2 @@
+Find missing parts to restore the training 
+facility after the attack.

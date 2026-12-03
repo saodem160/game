@@ -1,0 +1,3 @@
+Weapon damage now becomes
+higher when HP is less
+than 20 points.

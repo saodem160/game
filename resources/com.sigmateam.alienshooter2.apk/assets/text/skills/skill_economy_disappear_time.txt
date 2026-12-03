@@ -1,0 +1,2 @@
+The loot dropped by enemies 
+takes longer to disappear.

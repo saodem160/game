@@ -1,0 +1,4 @@
+Enhanced modification of the X80 SPARROW with 
+additional cryo-damage. The cryo effect is imposed 
+on enemies, slows them down and deals periodic damage.
+

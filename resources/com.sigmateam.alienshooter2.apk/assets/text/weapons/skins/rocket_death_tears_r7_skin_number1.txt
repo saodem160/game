@@ -1,0 +1,3 @@
+Enhanced modification the DEATH FIRE RB8 with additional
+shrapnel damage. The shells shatter into fragments, which
+cause additional area damage.

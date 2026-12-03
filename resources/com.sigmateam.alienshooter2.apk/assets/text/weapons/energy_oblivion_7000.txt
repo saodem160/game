@@ -1,0 +1,4 @@
+Light version of an industrial 
+molecular disintegrator.
+Has an excellent destructive capacity,
+but long reload time.

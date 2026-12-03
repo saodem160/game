@@ -1,0 +1,10 @@
+A figher with a weapon of this class 
+has high movement speed and 
+incredible accuracy. 
+At the same time, automatic weapons 
+deal less damage, compared to the 
+other weapon classes. 
+With a machine gun you must keep 
+moving, avoiding close combat and 
+dodging the shots of more powerful 
+weapons.

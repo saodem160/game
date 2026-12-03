@@ -1,0 +1,4 @@
+Armor used by heavily-armed fighters 
+of elite troops. Has a high level of
+protection, while mobility is
+decreased significantly.

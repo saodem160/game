@@ -1,0 +1,5 @@
+Flamethrower is an effective and 
+a powerful weapon, it hits a target 
+with special flammable compound.
+Regretfully, it takes a long time
+to change the canister on this model.

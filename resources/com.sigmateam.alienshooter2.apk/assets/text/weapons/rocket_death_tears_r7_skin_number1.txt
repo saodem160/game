@@ -1,0 +1,2 @@
+This version can fire special rounds
+with extra shrapnel damage.

@@ -1,0 +1,4 @@
+Heavy multi-barreled machinegun,
+that can be effectively used both 
+as offensive weapon and settled on
+a static mount.

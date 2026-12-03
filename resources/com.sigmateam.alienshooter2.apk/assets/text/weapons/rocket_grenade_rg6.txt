@@ -1,0 +1,6 @@
+Compact version of a grenade 
+launcher.
+This weapon is especially effective 
+against big bunches of the enemy,
+but the large weight has a negative 
+impact on soldier's mobility.

@@ -1,0 +1,4 @@
+Find the squad controlling the north 
+wing of the base.
+
+Don't let monsters capture the sector.

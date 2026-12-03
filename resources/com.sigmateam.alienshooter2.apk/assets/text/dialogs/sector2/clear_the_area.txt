@@ -1,0 +1,4 @@
+Some rooms of the bunker are entirely 
+occupied by monsters.
+
+We should do something about it!

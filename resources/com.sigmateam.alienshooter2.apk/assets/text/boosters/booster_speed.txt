@@ -1,0 +1,1 @@
+Increases character's movement speed.

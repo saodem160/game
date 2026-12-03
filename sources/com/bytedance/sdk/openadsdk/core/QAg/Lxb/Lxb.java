@@ -1,0 +1,80 @@
+package com.bytedance.sdk.openadsdk.core.QAg.Lxb;
+
+import android.app.Activity;
+import android.app.Application;
+import android.os.Bundle;
+
+/* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+/* JADX INFO: loaded from: classes.dex */
+public class Lxb implements Application.ActivityLifecycleCallbacks {
+    private static volatile Lxb Lxb;
+    private final LD LD;
+
+    private Lxb(Application application) {
+        this.LD = LD.Lxb(application);
+    }
+
+    public static Lxb Lxb(Application application) {
+        if (Lxb == null) {
+            synchronized (Lxb.class) {
+                try {
+                    if (Lxb == null) {
+                        Lxb = new Lxb(application);
+                        application.registerActivityLifecycleCallbacks(Lxb);
+                    }
+                } catch (Throwable th) {
+                    throw th;
+                }
+            }
+        }
+        return Lxb;
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityStarted(Activity activity) {
+        LD ld = this.LD;
+        if (ld != null) {
+            ld.Lxb(activity);
+        }
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityStopped(Activity activity) {
+        LD ld = this.LD;
+        if (ld != null) {
+            ld.LD(activity);
+        }
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityDestroyed(Activity activity) {
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityPaused(Activity activity) {
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityPostResumed(Activity activity) {
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityResumed(Activity activity) {
+    }
+
+    public String Lxb(String str, long j, int i) {
+        LD ld = this.LD;
+        if (ld != null) {
+            return ld.Lxb(str, j, i);
+        }
+        return "null";
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityCreated(Activity activity, Bundle bundle) {
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
+    }
+}

@@ -1,0 +1,4 @@
+Enhanced modification of the UAV TRN-2Q SWARM
+with additional acid damage. Acid deals periodic 
+damage. Enemies dying in acid explode, causing
+additional area damage.

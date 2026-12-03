@@ -1,0 +1,2 @@
+Chance of restoring HP
+after making a critical hit.

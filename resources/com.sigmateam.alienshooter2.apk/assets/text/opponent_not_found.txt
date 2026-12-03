@@ -1,0 +1,3 @@
+The opponent has not been found.
+
+Please, try again later...

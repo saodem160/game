@@ -1,0 +1,7 @@
+A number of non-standard
+engineering solutions, used in this 
+U.C.A.V. design provided the increased
+durability, compared to the previous 
+generation of military drones.
+It is fitted with 5.56x45 mm caliber
+light machineguns.

@@ -1,0 +1,3 @@
+Enhanced modification the SILBERT DM15 with additional
+shrapnel damage. The shells shatter into fragments, which
+cause additional damage on the area.

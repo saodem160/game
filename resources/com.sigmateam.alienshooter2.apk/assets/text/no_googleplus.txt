@@ -1,0 +1,8 @@
+The game features autosaving,
+backup and synchronization of game
+progress between devices via
+Google Play services.
+
+Please grant the app an access
+to your Google+ account
+for enabling these features.

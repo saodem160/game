@@ -1,0 +1,3 @@
+Restore the functionality of the radar 
+station to get current information on
+monsters' location.

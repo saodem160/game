@@ -1,0 +1,3 @@
+First-aid kits on the walls and 
+dropped by enemies heal 
+better now.

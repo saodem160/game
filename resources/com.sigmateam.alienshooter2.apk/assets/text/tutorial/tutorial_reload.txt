@@ -1,0 +1,7 @@
+Weapon reload
+
+Weapon reload takes certain time,
+depending on a weapon type.
+
+Always watch the ammo left
+in your clip!

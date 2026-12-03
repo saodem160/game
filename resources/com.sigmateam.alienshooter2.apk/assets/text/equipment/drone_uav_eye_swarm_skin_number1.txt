@@ -1,0 +1,3 @@
+In this version, the drones use special
+combat modules which cause extra 
+damage with acid.

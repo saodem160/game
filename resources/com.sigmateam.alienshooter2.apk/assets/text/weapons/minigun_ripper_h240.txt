@@ -1,0 +1,6 @@
+Large-caliber machinegun, that can be
+installed on a static mount. 
+High-capacity magazine allows
+for a prolonged battle, but due 
+to the weight, fighter's mobility 
+is decreased significantly.

@@ -1,0 +1,31 @@
+----< 2026-09-30 12:52:52 >----< D:\repository\resources\AlienShooter2\resources\VidViewer.exe (Jun 25 2012 08:59:40) >----
+ AMD Radeon RX 9070 XT
+   Enum display modes 1280x1024 X8R8G8B8 D16
+   Enum display modes 1024x768 X8R8G8B8 D16
+   Enum display modes 800x600 X8R8G8B8 D16
+   Enum display modes 640x480 X8R8G8B8 D16
+    WM_PAINT
+Selected display mode 900x700 A8R8G8B8 desktop X8R8G8B8 zbuffer D24S8
+!!!ERROR 12:52:52/0!!!GRAPH: 0x88760B59 Couldn't create the Effect
+TextureCaps=NOTPOWER2 COND_NON_POW2 DYNAMIC MAXSIZE=16384,16384 MAXTEXTUREMEMORY = -5242880
+BuildedPixelFormat = R5G6B5
+Create renderTarget (900, 700, A8R8G8B8)
+SetViewPort (3,46) - (897,697)
+Op = mod Arg1 = tex Arg2 = dif AOp = mod Arg1 = tex Arg2 = dif
+Op = mod Arg1 = tex Arg2 = dif AOp = mod Arg1 = tex Arg2 = difmod Arg1 = tex Arg2 = dif AOp = mod Arg1 = tex Arg2 = dif
+caps=HARDWARE AGP WINDOWED DOUBLEBUFFER DOTPRODUCT3 COLOR32 VSYNC STENCILTWOSIDED COLORWRITEENABLE PIXELSHADER=300 VERTEXSHADER=300 MaxStreams=16 MaxLights=10 MaxMemory=4086 
+0000 vid viewer object 400, 400, 48
+GRAPH::SetGraphDetail: MEDIUM
+Selected display mode 900x700 A8R8G8B8 desktop X8R8G8B8 zbuffer D24S8
+Create renderTarget (900, 700, A8R8G8B8)
+SetViewPort (3,46) - (897,697)
+Player release
+Sprite release
+Menu   release
+Average fps=0
+Script release
+No EmptyVid=0
+Vid    release (vid mem = 0)
+d3dDevice release 1
+d3d release 0
+ase 0

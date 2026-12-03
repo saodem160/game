@@ -1,0 +1,10 @@
+package com.facebook.ads;
+
+/* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+/* JADX INFO: loaded from: classes.dex */
+public final class BuildConfig {
+    public static final String APPLICATION_ID = "com.facebook.ads";
+    public static final String BUILD_TYPE = "releaseDL";
+    public static final boolean DEBUG = false;
+    public static final String VERSION_NAME = "6.19.0";
+}

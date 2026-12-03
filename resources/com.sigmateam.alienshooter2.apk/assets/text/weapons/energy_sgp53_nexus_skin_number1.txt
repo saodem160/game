@@ -1,0 +1,3 @@
+Modification supplemented with a 
+special combat module, which deals
+additional cryo-damage.

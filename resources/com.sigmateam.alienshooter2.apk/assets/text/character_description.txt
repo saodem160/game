@@ -1,0 +1,3 @@
+Choose available skill in
+the left bar to read its
+description.

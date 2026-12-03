@@ -1,0 +1,6 @@
+Plasma Shotgun. Shoots destructive 
+bundles of energy that successfully 
+eliminate the enemy. 
+However, plasma reserve is limited 
+and the recharging of batteries takes 
+much time.

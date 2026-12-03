@@ -1,0 +1,5 @@
+Is the door locked to the elevator?
+
+Look around. According to the
+protocol the key card must be
+somewhere beside.

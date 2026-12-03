@@ -1,0 +1,5 @@
+My technicians pinged one of the labs' 
+computers sending a strange signal.
+
+Please, try to reach the designated sector 
+and pick the data from that terminal.

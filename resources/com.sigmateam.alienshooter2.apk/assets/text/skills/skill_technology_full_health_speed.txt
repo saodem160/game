@@ -1,0 +1,2 @@
+Movement speed with
+full HP is higher now.

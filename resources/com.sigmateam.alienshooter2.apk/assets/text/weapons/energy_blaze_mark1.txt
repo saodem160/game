@@ -1,0 +1,5 @@
+A standard ray gun. Used by some 
+military units. Usually used at close 
+range, though its small magazine
+does not provide for prolonged
+encounters.

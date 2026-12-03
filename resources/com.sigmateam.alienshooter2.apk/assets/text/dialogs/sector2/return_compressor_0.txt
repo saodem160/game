@@ -1,0 +1,4 @@
+Apparently, all locks are heavily 
+encrypted. The command sent us 
+a special decoder that will help us 
+getting into the bunker.

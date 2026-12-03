@@ -1,0 +1,4 @@
+The connection with
+the enemy failed.
+
+Please, try again later.

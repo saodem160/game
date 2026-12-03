@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill">
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000"/>
+            <size
+                android:height="1200px"
+                android:width="1000px"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="fill"
+        android:drawable="@drawable/xsolla_mobile_twa_logo"
+        android:left="60px"
+        android:top="465px"
+        android:right="60px"
+        android:bottom="465px"/>
+    <item
+        android:gravity="fill"
+        android:height="76px"
+        android:width="960px"
+        android:drawable="@drawable/xsolla_mobile_twa_logo_footer"
+        android:left="75px"
+        android:top="1025px"
+        android:right="75px"
+        android:bottom="10px"/>
+</layer-list>

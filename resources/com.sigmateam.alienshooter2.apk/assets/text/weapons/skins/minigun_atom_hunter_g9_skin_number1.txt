@@ -1,0 +1,3 @@
+Enhanced modification NVBN HUNTER-4 with additional
+damage radius. Explosive cartridges cause additional 
+area damage.

@@ -1,0 +1,4 @@
+A modified copy of a classic battle 
+helmet Defender. 
+It has improved characteristics of
+armoring, but also weighs a lot.

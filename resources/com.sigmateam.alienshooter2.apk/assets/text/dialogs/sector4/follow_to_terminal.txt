@@ -1,0 +1,3 @@
+The teleport is blocked, we need to find
+another way. Try activating this elevator
+from a terminal.

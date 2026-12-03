@@ -1,0 +1,3 @@
+Use acid shot to block the enemy.
+The size of acid pool depends
+on the number of bullets.

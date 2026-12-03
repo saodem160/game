@@ -1,0 +1,2 @@
+(Try switching on if having performance issues. May cause graphic
+artifacts. RESTART the game to enable).

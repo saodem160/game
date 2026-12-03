@@ -1,0 +1,5 @@
+ROOM #1:
+OPEN
+
+ROOM #2:
+OPEN

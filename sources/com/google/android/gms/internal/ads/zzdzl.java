@@ -1,0 +1,15 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class zzdzl {
+    public final int zza;
+    public final int zzb;
+    public final int zzc;
+
+    public zzdzl(int i, int i2, int i3) {
+        this.zza = i;
+        this.zzc = i3;
+        this.zzb = i2;
+    }
+}

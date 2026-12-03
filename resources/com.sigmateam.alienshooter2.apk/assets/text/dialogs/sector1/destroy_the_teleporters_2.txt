@@ -1,0 +1,5 @@
+Transport's ready! Unfortunately,
+we can't hit the road while it's
+blocked by enemy teleports.
+
+Please, get rid of them!

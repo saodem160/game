@@ -1,0 +1,3 @@
+Modification supplemented with
+special combat modules that deal 
+additional acid attacks.

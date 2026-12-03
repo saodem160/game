@@ -1,0 +1,4 @@
+No connection with iCloud services.
+Game progress wasn't synchronized,
+game achievements are not
+available.

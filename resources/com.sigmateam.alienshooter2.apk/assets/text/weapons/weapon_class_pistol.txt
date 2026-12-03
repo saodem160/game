@@ -1,0 +1,9 @@
+This weapon class is characterized 
+by high damage and low fire rate.
+To take an accurate shot you need to 
+stand still and turn aiming mode on.
+Shooting this weapon from the hip is 
+effective only at close range.
+When you fire a handgun you move 
+slower, regardless of the aiming 
+mode.

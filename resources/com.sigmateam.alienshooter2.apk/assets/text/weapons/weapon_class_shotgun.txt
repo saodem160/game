@@ -1,0 +1,9 @@
+Unlike all the other weapon classes, 
+damage of a shotgun depends on the 
+shooting distance. 
+A fighter with a shotgun has medium 
+speed and deals devastating damage 
+at close range. Shooting accuracy 
+is little influenced by movement.
+Firing a shotgun slows you down 
+greatly.

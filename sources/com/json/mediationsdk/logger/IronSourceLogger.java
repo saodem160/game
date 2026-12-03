@@ -1,0 +1,69 @@
+package com.json.mediationsdk.logger;
+
+/* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+/* JADX INFO: loaded from: classes3.dex */
+public abstract class IronSourceLogger {
+    int a;
+    private String b;
+
+    /* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+    public class IronSourceLogLevel {
+        public static final int ERROR = 3;
+        public static final int GENERAL = 4;
+        public static final int INFO = 1;
+        public static final int VERBOSE = 0;
+        public static final int WARNING = 2;
+
+        public IronSourceLogLevel() {
+        }
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+    public enum IronSourceTag {
+        API,
+        ADAPTER_API,
+        CALLBACK,
+        ADAPTER_CALLBACK,
+        NETWORK,
+        INTERNAL,
+        NATIVE,
+        EVENT
+    }
+
+    public IronSourceLogger(String str) {
+        this.b = str;
+        this.a = 0;
+    }
+
+    public int a() {
+        return this.a;
+    }
+
+    public String b() {
+        return this.b;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj != null && (obj instanceof IronSourceLogger)) {
+            IronSourceLogger ironSourceLogger = (IronSourceLogger) obj;
+            String str = this.b;
+            if (str != null && str.equals(ironSourceLogger.b)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public abstract void log(IronSourceTag ironSourceTag, String str, int i);
+
+    public abstract void logException(IronSourceTag ironSourceTag, String str, Throwable th);
+
+    public void setDebugLevel(int i) {
+        this.a = i;
+    }
+
+    public IronSourceLogger(String str, int i) {
+        this.b = str;
+        this.a = i;
+    }
+}

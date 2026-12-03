@@ -1,0 +1,3 @@
+Movement speed increases 
+after using a first-aid kit
+or a grenade.

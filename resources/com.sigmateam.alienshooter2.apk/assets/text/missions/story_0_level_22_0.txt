@@ -1,0 +1,2 @@
+Reach the designated sector
+and collect data from the terminal.

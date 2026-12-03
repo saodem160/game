@@ -1,0 +1,11 @@
+These are the standard weapons for 
+heavy infantry, dealing area damage
+and letting you attack the enemies 
+hiding behind cover. 
+A fighter wielding such a weapon has 
+low mobility. Accuracy is barely 
+affected by moving.
+
+Note that on the Arenas rocket 
+launchers damage all the players 
+in the blast radius.

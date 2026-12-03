@@ -1,0 +1,5 @@
+According to the data, the backup
+server is in the laboratory facility.
+
+Unfortunately, this facility is powered
+down completely.

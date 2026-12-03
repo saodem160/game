@@ -1,0 +1,3 @@
+Enhanced modification the PPSH 41RH with additional
+fire damage. Enemies are set on fire and receive a lot
+of periodic damage.

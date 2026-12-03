@@ -1,0 +1,21 @@
+package com.bytedance.adsdk.Lxb;
+
+import android.text.TextUtils;
+import org.json.JSONObject;
+
+/* JADX INFO: compiled from: r8-map-id-511f4df2e396d9202b25557cda858d637936d95744e6106f247e21efccdcb223 */
+/* JADX INFO: loaded from: classes.dex */
+public class LD implements JXs {
+    @Override // com.bytedance.adsdk.Lxb.JXs
+    public Object Lxb(JSONObject jSONObject, Object[] objArr) {
+        if (objArr != null && objArr.length > 0) {
+            for (Object obj : objArr) {
+                String strValueOf = String.valueOf(obj);
+                if (!TextUtils.isEmpty(strValueOf) && !TextUtils.equals(strValueOf, "null")) {
+                    return strValueOf;
+                }
+            }
+        }
+        return null;
+    }
+}

@@ -1,0 +1,8 @@
+The game features autosaving,
+backup and synchronization of
+game progress between devices
+via iCloud service.
+
+Please grant the app an access
+to Game Center
+for enabling these features.

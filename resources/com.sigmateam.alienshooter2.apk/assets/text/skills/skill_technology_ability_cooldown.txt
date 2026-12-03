@@ -1,0 +1,2 @@
+Reload time for weapon 
+abilities is reduced.

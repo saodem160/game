@@ -1,0 +1,8 @@
+This weapon class is easiest 
+to master. 
+Energy weapons deal medium 
+damage and barely slow the fighter 
+down when fired. 
+You can hit the bull's eye from 
+any position, regardless of the 
+distance.

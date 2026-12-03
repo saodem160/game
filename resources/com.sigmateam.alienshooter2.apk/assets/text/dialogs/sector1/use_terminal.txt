@@ -1,0 +1,5 @@
+We can't access this door via
+common network.
+
+Find the nearest terminal and try
+to unlock the door with it.

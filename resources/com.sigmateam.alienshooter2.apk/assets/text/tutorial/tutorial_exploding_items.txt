@@ -1,0 +1,4 @@
+Warning!
+There are explosives in the game,
+which can damage you.
+Use them carefully.

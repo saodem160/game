@@ -1,0 +1,6 @@
+This base is way bigger we've expected.
+
+First, we need to disable the automated 
+security system.
+Then we can go on with the investigation. 
+Go!

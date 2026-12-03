@@ -1,0 +1,2 @@
+Grenade damage 
+is higher now.

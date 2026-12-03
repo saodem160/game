@@ -1,0 +1,3 @@
+Attention! In this mode, all in-game weapons' 
+parametrs are equalized. A player with a more 
+powerful weapon doesn't get an advantage.

@@ -1,0 +1,7 @@
+Infantry support system consisting of
+three U.C.A.V. units controlled by a 
+centralized navigation system.
+Such firepower distribution allows
+hitting several targets in different
+sectors, providing efficient defense
+of the user.

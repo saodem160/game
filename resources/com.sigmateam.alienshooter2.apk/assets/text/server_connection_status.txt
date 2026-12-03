@@ -1,0 +1,2 @@
+The game can not access the servers.
+Your progress may not persist.
